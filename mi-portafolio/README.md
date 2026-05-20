@@ -1,16 +1,42 @@
-# React + Vite
+# Portafolio Profesional - Maria Agustina Valbuena 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+¡Bienvenidos a mi portafolio web dinámico! Este proyecto fue desarrollado desde cero utilizando **React** y **Vite**, montado sobre un entorno de desarrollo en **WSL (Windows Subsystem for Linux)**. 
 
-Currently, two official plugins are available:
+El diseño cuenta con una estética oscura futurista inspirada en Inteligencia Artificial, utilizando tarjetas con efecto de cristal esmerilado (*glassmorphism*) y un formulario de contacto interactivo estilo consola de comandos.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+##  Tecnologías Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React (Componentes Funcionales), JavaScript (ES6+), HTML5, CSS3 Avanzado (Custom Properties & Animaciones).
+- **Entorno de Desarrollo:** Vite, WSL (Ubuntu), Node.js, Git & GitHub.
+- **Metodologías & Lógica:** Arquitectura de componentes, Programación Orientada a Objetos (POO).
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##  Proyectos Destacados en este Portafolio
+
+En la sección de proyectos se listan desarrollos reales enfocados en la lógica y el backend:
+1. **API Backend & Documentación (Turnos Médicos):** Diseño de API robusta en Node.js/Express.
+2. **Sistema de Base de Datos (Fábrica de Maniquíes):** Modelado relacional y estructura lógica en SQL.
+3. **Sistema de Gestión Web (MVC):** Desarrollo colaborativo aplicando POO y patrón Arquitectónico Modelo-Vista-Controlador.
+
+---
+
+## 🔧 Cómo Ejecutar el Proyecto Localmente
+
+Si querés clonar este repositorio y correrlo en tu máquina (preferentemente en entornos Linux/WSL):
+
+1. Clonar el repositorio:
+   Bash
+   git clone [https://github.com/Agustinaqq/tu-repositorio.git]
+   
+2. Instalar las dependencias de Node:
+
+Bash
+npm install
+
+Iniciar el servidor de desarrollo local:
+
+Bash
+npm run dev
